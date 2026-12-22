@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 284" fill="#191915">
+<style>
+@media (prefers-reduced-motion:no-preference){
+#runner{animation:hop .54s ease-in-out infinite}
+#feet{transform-origin:675px 194px;animation:stride .54s ease-in-out infinite}
+#eyes{animation:peek 4s infinite}
+@keyframes hop{50%{transform:translateY(-7px)}}
+@keyframes stride{50%{transform:rotate(-8deg)}}
+@keyframes peek{0%,55%,100%{transform:translateX(0)}65%,88%{transform:translateX(-11px)}}
+}
+</style>
+<path fill="#ffcf32" d="M14 0H516a12 12 0 0 0 24 0H816q14 0 14 14v256q0 14-14 14H540a12 12 0 0 0-24 0H14q-14 0-14-14V14Q0 0 14 0"/>
+<path stroke="#191915" stroke-width="2" stroke-dasharray="7 7" d="M528 20v244"/>
+<text x="34" y="46" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="bold" letter-spacing="3">HI, I'M</text>
+<path d="M33 62h35v88h50v29H33zm92 29h32v52q0 12 11 12t11-14V91h32v88h-31v-10q-8 12-26 12-29 0-29-33zm96-29h32v59l22-30h38l-31 35 33 53h-38l-17-31-7 8v23h-32z"/>
+<path fill-rule="evenodd" d="M315 119q3-31 44-31 42 0 42 33v39l2 19h-31l-2-9q-8 11-27 11-31 0-31-26 0-24 32-28l24-4v-4q0-9-10-9t-12 9zm54 21-14 3q-11 2-11 10 0 7 9 7 16 0 16-17z"/>
+<path d="M407 150h30q1 10 14 10 11 0 11-6 0-5-13-7-40-6-40-29 0-30 41-30 38 0 41 29h-30q-2-9-12-9t-10 6q0 4 16 7 39 5 39 29 0 31-44 31-40 0-43-31z"/>
+<rect x="32" y="201" width="462" height="58" rx="5"/>
+<text x="263" y="242" text-anchor="middle" fill="#ffcf32" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="35" textLength="424" lengthAdjust="spacingAndGlyphs">MISSING: AGENT 3101</text>
+<ellipse cx="675" cy="254" rx="98" ry="5"/>
+<g stroke="#191915" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path stroke-width="4" d="M554 92h45m-26 13h16m-41 56h24"/>
+<g id="runner">
+<g id="feet">
+<path stroke-width="13" d="M663 161q-12 68-66 37m89-34q-3 42 60 50"/>
+<g fill="#fff9e6" stroke-width="5">
+<path d="M611 190l-16 30-10-6q-15 19-28 4-10-12 25-53l18 11-3 8z"/>
+<path fill="#ed4932" d="M561 222q-17-9 17-60l8 5q-29 43-25 55z"/>
+<path d="M729 199l17 1q7-32 26-23 13 6 8 55l-50-1z"/>
+<path fill="#ed4932" d="M727 224h55v10h-55z"/>
+<path d="M751 197l7 2m-10 5 7 2m-166-16-5 5m10 1-4 5" stroke-width="3"/>
+</g></g>
+<path stroke-width="12" d="M715 130q59 59 72-18"/>
+<path fill="#fff9e6" stroke-width="5" d="M776 124q-22-21-9-28l5-2q2-17 16-12 10-7 16 4 14 5-2 28l-9 14z"/>
+<path stroke-width="4" d="M772 94q23 3 6 14m10-26-2 9m18-5-6 10"/>
+<g transform="rotate(10 680 116)" stroke-width="6">
+<path fill="#ed4932" d="M610 169l-9-108q0-8 8-8h46l15 13h67q10 0 10 10v94z"/>
+<path fill="#fff9e6" d="M614 94l11-56 106 5 3 57z"/>
+<path fill="#fff9e6" d="M624 90l25-68 100 19-14 58z"/>
+<path fill="#fff9e6" d="M610 169l13-83q2-8 10-8h123q9 0 6 10l-15 81q-1 7-10 7H618q-9 0-8-7z"/>
+<g id="eyes" fill="#191915" stroke="none"><ellipse cx="698" cy="116" rx="7" ry="17"/><ellipse cx="721" cy="116" rx="7" ry="17"/></g>
+<path stroke-width="4" d="M701 146q6-7 15-3"/>
+</g>
+<path stroke-width="12" d="M644 121q-62-19-68 13"/>
+<g transform="translate(-12 -16)">
+<path stroke-width="5" fill="#fff9e6" d="M573 143q14-9 31 1l5 13q2 12-10 11-4 9-14 4-10 3-13-7-9-2 1-22z"/>
+<path stroke-width="4" d="M599 168l-2-8m-12 12-1-9m-12 2 2-6"/>
+</g></g></g></svg>

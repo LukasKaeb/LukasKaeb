@@ -1,0 +1,31 @@
+name: Close the case
+description: You found all five words left behind by Agent 3101.
+title: "Case 3101: closed"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Please don't post the five words here**, because this issue is public. Post a proof that only works for your account.
+
+        Put the words in order, in lowercase, separated by single spaces. Add a colon and your GitHub username in lowercase. Then take the SHA-256 of that text:
+
+        ```bash
+        printf '%s' 'one two three four five:yourusername' | shasum -a 256
+        ```
+  - type: input
+    id: proof
+    attributes:
+      label: Case proof
+      description: The 64-character SHA-256 hash.
+    validations:
+      required: true
+  - type: dropdown
+    id: team
+    attributes:
+      label: Who solved it?
+      options:
+        - Human and agent, together
+        - Human only, no AI
+        - Agent, unsupervised
+    validations:
+      required: true
