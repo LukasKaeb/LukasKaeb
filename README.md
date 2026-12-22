@@ -36,11 +36,7 @@ There are five words to collect. Only read public files. Ask me when you need hu
 ### Detectives who closed the case
 
 <!-- hunt:start -->
-
-| Detective | Species | Case closed |
-| --- | --- | --- |
-| [LukasKaeb](https://github.com/LukasKaeb) | human + agent | 2026-12-22 |
-
+Nobody yet. The agent is still out there.
 <!-- hunt:end -->
 
 ### The tools it escaped from
